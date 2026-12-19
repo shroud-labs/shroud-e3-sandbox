@@ -1,0 +1,13 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  ci-passed:
+    name: CI passed
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "shroud-e3-ci-ok"
